@@ -93,7 +93,7 @@
 
 - **M.Sc. Applied Artificial Intelligence** — Prince Sattam Bin Abdulaziz University *(2024–2026)*
 - **B.Sc. Information Technology** — Saudi Electronic University *(2019–2023)*
-- **B.Sc. Applied Medical Science** — Qassim University *(2011–2017)*
+- **B.Sc. Laboratory Medicine ** — Qassim University *(2011–2017)*
 
 ## 📚 Selected Publications
 
